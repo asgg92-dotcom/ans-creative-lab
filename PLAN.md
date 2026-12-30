@@ -18,7 +18,7 @@ Last Updated: 2026-02-18 (수) 15:30
   - Zdog.js
   - Matter.js (2D Physics)
 - 아이콘: Lucide React
-- 배포: Vercel (완료)
+- 배포: Vercel
 
 ## 3. 기능 명세 및 UI 구조
 

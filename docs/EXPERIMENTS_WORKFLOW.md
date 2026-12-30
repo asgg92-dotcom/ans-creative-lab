@@ -14,7 +14,9 @@
 
 - **links.ts**: 메인 페이지에 표시되는 완료된 프로젝트만 등록
 - **experiments.ts**: 실험(미완료) 프로젝트 등록 → `/ex` 인덱스에서 목록 확인
-- **/ex**: 실험 목록 페이지, 클릭 시 `/projects/[slug]`로 이동
+- **/ex**: 실험 목록 페이지 (썸네일 카드), 클릭 시 `/projects/[slug]`로 이동
+- **/projects**: 완료 프로젝트 목록 페이지 (썸네일 카드)
+- **썸네일**: `public/images/projects/{slug}.webp` (또는 `links.ts` / `experiments.ts`의 `thumbnail` 필드)
 
 ## 새 실험 시작하기
 

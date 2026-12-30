@@ -47,6 +47,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 미완료 프로젝트는 메인에 노출하지 않고 별도로 관리합니다.
 
 - **로컬 확인**: `npm run dev` → `/ex` 접속 → 링크 클릭으로 각 실험 페이지 확인
+- **썸네일 갱신**: `npm run dev` 실행 중 → `npm run capture-thumbnails` (각 `/projects/*` 첫 화면 캡처 → `public/images/projects/`)
 - **워크플로우**: [docs/EXPERIMENTS_WORKFLOW.md](docs/EXPERIMENTS_WORKFLOW.md) 참고
 
 ## Deployment

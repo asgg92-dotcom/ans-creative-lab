@@ -1,0 +1,62 @@
+{
+  "$schemaNote": "Data-Node Alphabet: 런타임에 buildGlyphElements(letter, seed, cellSize)가 동일 형태의 객체를 생성합니다.",
+  "letter": "A",
+  "seed": 1234567890,
+  "cellSize": 22,
+  "elements": [
+    {
+      "kind": "hatch",
+      "x1": 10,
+      "y1": 4,
+      "x2": 10,
+      "y2": 18,
+      "t": 0.42
+    },
+    {
+      "kind": "ring",
+      "cx": 44,
+      "cy": 55,
+      "r": 6.2,
+      "t": 0.71
+    },
+    {
+      "kind": "dot",
+      "cx": 33,
+      "cy": 77,
+      "r": 3,
+      "fill": "green",
+      "t": 0.15
+    },
+    {
+      "kind": "dot",
+      "cx": 50,
+      "cy": 88,
+      "r": 2.5,
+      "fill": "orange",
+      "t": 0.88
+    },
+    {
+      "kind": "pulse",
+      "y": 120,
+      "xs": [30, 52, 74],
+      "t": 0.33
+    },
+    {
+      "kind": "core",
+      "x": 40,
+      "y": 60,
+      "w": 16,
+      "h": 16,
+      "pixels": [
+        [false, true, false, true, false, true, false],
+        [true, false, true, false, true, false, true],
+        [false, true, true, false, false, true, false],
+        [true, true, false, true, false, false, true],
+        [false, false, true, false, true, true, false],
+        [true, false, false, true, true, false, true],
+        [false, true, false, false, true, false, false]
+      ],
+      "t": 0.05
+    }
+  ]
+}
